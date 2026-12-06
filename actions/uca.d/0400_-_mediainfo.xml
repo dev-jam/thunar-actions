@@ -1,7 +1,7 @@
 <action>
 	<icon>drive-harddisk</icon>
 	<name>mediainfo</name>
-	<command>mediainfo-thunar %F</command>
+	<command>mediainfo-gui-multi %F</command>
 	<description>Shows media info</description>
 	<patterns>*</patterns>
 	<audio-files/>

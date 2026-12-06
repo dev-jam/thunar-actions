@@ -39,6 +39,8 @@ fails when it is used. Several call commands of
 | Convert audio channels, check FLAC files | `aud-convert-channels`, `check-flac` (devjam-tools) |
 | Convert video (MKV, MP4, AVI), VIDEO_TS to ISO | `vid-convert-container`, `vid-convert-codec`, `convert-folder-to-video-iso` (devjam-tools) |
 | Change FourCC to XVID | cfourcc |
+| Media information | `mediainfo-gui-multi` (devjam-tools), mediainfo-gui |
+| Extract the video from a motion photo (`MVIMG_*.jpg`) | `extract-microvideo` (devjam-tools) |
 | Compress each file or folder to tar (zstd, gzip, lz4) | `tar-all-files` (devjam-tools), zenity |
 | Duplicate and unique files | `check-*-fclones` (devjam-tools), fclones, zenity |
 | Compare in Meld or Kompare | meld, kompare |

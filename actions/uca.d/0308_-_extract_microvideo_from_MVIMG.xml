@@ -1,7 +1,7 @@
 <action>
 	<icon>audio-speakers</icon>
 	<name>Extract microvideo from MVIMG</name>
-	<command>extract-microvideo-batch %F</command>
+	<command>for f in %F; do extract-microvideo &quot;$f&quot;; done</command>
 	<description>Extract microvideo from MVIMG</description>
 	<range></range>
 	<patterns>*.jpg;*.JPG</patterns>
