@@ -1,7 +1,7 @@
 <action>
 	<icon>meld</icon>
 	<name>Concatenate text files</name>
-	<command>cat %F &gt; &apos;uca.xml.new&apos;</command>
+	<command>cat %F &gt; &quot;merged_$(date +%%Y-%%m-%%d_%%H.%%M.%%S).txt&quot;</command>
 	<description>Concatenate text files</description>
 	<patterns>*</patterns>
 	<text-files/>
