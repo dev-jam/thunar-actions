@@ -1,8 +1,8 @@
 # thunar-actions
 
 A collection of Thunar custom actions (right-click menu entries) for
-audio and video conversion, images, archives, duplicate checks, file
-comparison and MATLAB, plus a small wrapper that keeps them in Thunar's
+audio and video conversion, images, archives, duplicate checks and file
+comparison, plus a small wrapper that keeps them in Thunar's
 `uca.xml` without overwriting the user's own actions.
 
 ## How it works
@@ -15,6 +15,10 @@ file instead:
   `/usr/local/share/Thunar-custom-actions`; `/usr/share/...` in the
   Debian package);
 * the user's own actions in `~/.config/Thunar/uca.d/*.xml`.
+
+Other packages can add actions of their own by installing files in the
+system `uca.d` directory; the Debian package `devjam-science-thunar-actions`
+does that for the lab's MATLAB and EyeLink actions.
 
 The wrapper `thunar` is installed in place of the `thunar` command. Each
 time Thunar starts, it writes `uca.xml` from `start.xml`, the system
@@ -46,7 +50,6 @@ fails when it is used. Several call commands of
 | Compare in Meld or Kompare | meld, kompare |
 | Concatenate images into a matrix | montage (ImageMagick) |
 | Find files, disk usage, rename | catfish, baobab, gprename |
-| Run a MATLAB script, EyeLink EDF to ASC | `matlab-run-cli-bg`, `matlab-run-cli-exp`, edf2asc |
 | Terminal, open as root, links, clipboard | xfce4-terminal, exo-open, pkexec, xclip |
 
 ## Install
