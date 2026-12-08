@@ -78,7 +78,7 @@ this with `dpkg-divert`).
 
 * Debian: `devjam-thunar-actions` in the apt repository
   <https://dev-jam.github.io/debian/>. Its packaging lives in
-  <https://github.com/dev-jam/debian-packages/tree/main/devjam-thunar-actions>.
+  <https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-thunar-actions>.
 
 ## License
 
